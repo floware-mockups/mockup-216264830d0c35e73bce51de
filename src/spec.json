@@ -1,0 +1,209 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione e aggiornamento delle presenze, degli orari di entrata e uscita e delle attività svolte in un laboratorio didattico inventato.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Elenco delle presenze giornaliere e delle attività svolte dai partecipanti.",
+      "metrics": [
+        {
+          "label": "Presenze registrate",
+          "value": "8"
+        },
+        {
+          "label": "Entrate puntuali",
+          "value": "6"
+        },
+        {
+          "label": "Uscite registrate",
+          "value": "7"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività",
+        "Esito"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Lumo",
+          "09:00",
+          "12:30",
+          "Esperimenti con carta",
+          "Presente"
+        ],
+        [
+          "12/05/2026",
+          "Vela",
+          "09:08",
+          "12:30",
+          "Esperimenti con carta",
+          "Presente"
+        ],
+        [
+          "12/05/2026",
+          "Nubi",
+          "08:55",
+          "12:25",
+          "Modellazione con argilla",
+          "Presente"
+        ],
+        [
+          "13/05/2026",
+          "Lumo",
+          "09:02",
+          "12:28",
+          "Osservazione delle piante",
+          "Presente"
+        ],
+        [
+          "13/05/2026",
+          "Vela",
+          "09:00",
+          "—",
+          "Osservazione delle piante",
+          "Uscita da registrare"
+        ],
+        [
+          "13/05/2026",
+          "Nubi",
+          "—",
+          "—",
+          "—",
+          "Assente"
+        ],
+        [
+          "14/05/2026",
+          "Lumo",
+          "09:00",
+          "12:30",
+          "Costruzioni geometriche",
+          "Presente"
+        ],
+        [
+          "14/05/2026",
+          "Vela",
+          "09:12",
+          "12:30",
+          "Costruzioni geometriche",
+          "Presente"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Partecipante",
+        "Entrata",
+        "Uscita",
+        "Attività",
+        "Esito"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Registro delle attività del laboratorio, con partecipazione e stato di completamento.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "8"
+        },
+        {
+          "label": "Completate",
+          "value": "6"
+        },
+        {
+          "label": "In corso",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Attività",
+        "Gruppo",
+        "Referente",
+        "Durata",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2026",
+          "Esperimenti con carta",
+          "Gruppo Lumo",
+          "Vela",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "12/05/2026",
+          "Modellazione con argilla",
+          "Gruppo Nubi",
+          "Lumo",
+          "60 min",
+          "Completata"
+        ],
+        [
+          "13/05/2026",
+          "Osservazione delle piante",
+          "Gruppo Vela",
+          "Nubi",
+          "75 min",
+          "In corso"
+        ],
+        [
+          "13/05/2026",
+          "Costruzioni geometriche",
+          "Gruppo Lumo",
+          "Vela",
+          "60 min",
+          "Completata"
+        ],
+        [
+          "14/05/2026",
+          "Percorsi di luce",
+          "Gruppo Nubi",
+          "Lumo",
+          "90 min",
+          "Completata"
+        ],
+        [
+          "14/05/2026",
+          "Stampa con foglie",
+          "Gruppo Vela",
+          "Nubi",
+          "60 min",
+          "In corso"
+        ],
+        [
+          "15/05/2026",
+          "Piccoli ponti",
+          "Gruppo Lumo",
+          "Vela",
+          "75 min",
+          "Completata"
+        ],
+        [
+          "15/05/2026",
+          "Diario delle scoperte",
+          "Gruppo Nubi",
+          "Lumo",
+          "45 min",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Attività",
+        "Gruppo",
+        "Referente",
+        "Durata",
+        "Stato"
+      ]
+    }
+  ]
+}
